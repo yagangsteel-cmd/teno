@@ -1,0 +1,4 @@
+# 添加远程仓库
+git remote add origin https://github.com/yagangsteel-cmd/tenometal.git
+# 推送到 GitHub
+git push -u origin main
